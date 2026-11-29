@@ -95,6 +95,12 @@
 			{"ntwon_ip_x", "24", NULL, FALSE},
 			{0,0,0,0}
 		};
+	struct variable variables_HXCLI_HXCLIroute[] = {
+			{"hxcli_name_x", "24", NULL, FALSE},
+			{"hxcli_route_x", "24", NULL, FALSE},
+			{"hxcli_ip_x", "24", NULL, FALSE},
+			{0,0,0,0}
+		};
 	struct variable variables_HXSDWAN_HXSDWANLrout[] = {
 			{"hxwan_name_x", "24", NULL, FALSE},
 			{"hxwan_route_x", "24", NULL, FALSE},
