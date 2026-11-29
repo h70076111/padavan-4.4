@@ -441,9 +441,9 @@ if (found_app_etink()){
 if (found_app_bafa()){
 	tabtitle[24] = new Array("", "巴法云物联网");
 }
-if (found_app_hxadwan()){
+if (found_app_hxsdwan()){
 	tabtitle[25] = new Array("", "HXSDWAN");
-}
+}s
 
 //Level 3 Tab title
 
