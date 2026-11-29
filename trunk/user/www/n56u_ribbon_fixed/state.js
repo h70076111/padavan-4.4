@@ -443,7 +443,7 @@ if (found_app_bafa()){
 }
 if (found_app_hxsdwan()){
 	tabtitle[25] = new Array("", "HXSDWAN");
-}s
+}
 
 //Level 3 Tab title
 
