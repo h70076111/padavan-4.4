@@ -237,7 +237,18 @@
 			{"w_men", "", NULL, FALSE},
 			{"w_adbyby", "", NULL, FALSE},
 			{"w_pdnsd", "", NULL, FALSE},
-
+			{"w_wyy", "", NULL, FALSE},
+			{"w_aldriver", "", NULL, FALSE},
+			{"w_uuplugin", "", NULL, FALSE},
+			{"w_lucky", "", NULL, FALSE},
+			{"w_cloudflared", "", NULL, FALSE},
+			{"w_hxcli", "", NULL, FALSE},
+			{"w_n2v6", "", NULL, FALSE},
+			{"w_ntwon", "", NULL, FALSE},
+			{"w_nelink", "", NULL, FALSE},
+			{"w_hxsdwan", "", NULL, FALSE},
+			{"w_etink", "", NULL, FALSE},
+			{"w_cloudflare", "", NULL, FALSE},
 	};
 
 	struct variable variables_WLANConfig11b_rt_RBRList[] = {
@@ -813,38 +824,6 @@
 			{"rt_ACLList", "Group", ARGV((char*)variables_DeviceSecurity11b_rt_ACLList, "64", "32", "rt_macnum_x"), EVM_RESTART_WIFI2},
 			{0,0,0,0}
 		};
-
-    struct variable variables_DwebConf[] = {
-			{"w_ai", "", NULL, FALSE},
-			{"w_vpn_s", "", NULL, FALSE},
-			{"w_vpn_c", "", NULL, FALSE},
-			{"w_wnet", "", NULL, FALSE},
-			{"w_sys", "", NULL, FALSE},
-			{"w_usb", "", NULL, FALSE},
-			{"w_net", "", NULL, FALSE},
-			{"w_log", "", NULL, FALSE},
-			{"w_scu", "", NULL, FALSE},
-			{"w_dnsf", "", NULL, FALSE},
-			{"w_ss", "", NULL, FALSE},
-			{"w_men", "", NULL, FALSE},
-			{"w_adbyby", "", NULL, FALSE},
-			{"w_pdnsd", "", NULL, FALSE},
-			{"w_aliddns", "", NULL, FALSE},
-			{"w_frp", "", NULL, FALSE},
-			{"w_caddy", "", NULL, FALSE},
-			{"w_wyy", "", NULL, FALSE},
-			{"w_aldriver", "", NULL, FALSE},
-			{"w_uuplugin", "", NULL, FALSE},
-			{"w_lucky", "", NULL, FALSE},
-			{"w_cloudflared", "", NULL, FALSE},
-			{"w_hxcli", "", NULL, FALSE},
-			{"w_n2v6", "", NULL, FALSE},
-			{"w_ntwon", "", NULL, FALSE},
-			{"w_nelink", "", NULL, FALSE},
-			{"w_hxsdwan", "", NULL, FALSE},
-			{"w_etink", "", NULL, FALSE},
-			{"w_cloudflare", "", NULL, FALSE},
-	};
 
 	struct variable variables_WLANAuthentication11a[] = {
 #if BOARD_HAS_5G_RADIO
