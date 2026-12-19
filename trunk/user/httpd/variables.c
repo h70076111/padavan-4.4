@@ -221,7 +221,6 @@
 		};
 #endif
 
-
 	 struct variable variables_DwebConf[] = {
 	        {"w_ai", "", NULL, FALSE},
 			{"w_vpn_s", "", NULL, FALSE},
